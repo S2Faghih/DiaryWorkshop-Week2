@@ -1,12 +1,17 @@
 ---
 name: review-acceptance-criteria
-description: Use when a requirement is vague and needs to become an observable, testable acceptance criterion.
+description: Use when a requirement is vague and needs to be converted into observable, testable acceptance criteria before implementation.
 ---
+
 ## Input
-One vague requirement and its user flow.
+One vague requirement and the user flow it describes.
+
 ## Steps
-1. Mark each word you cannot check on screen.
-2. Rewrite as Given (initial state), When (specific input/action), Then (observable result and what must not happen).
-3. Anything the input does not decide becomes an open question, not an assumption.
+1. Identify words that cannot be checked directly on screen or through a repeatable action.
+2. Rewrite the requirement as Given / When / Then. Include the starting state, user action or input, and observable result.
+3. Record anything the requirement does not decide as an open question. Do not guess or silently turn an assumption into a requirement.
+
 ## Output
-One criterion and one open question.
+- One testable Given / When / Then acceptance criterion.
+- At least one open question, or `None identified` if the requirement is fully specified.
+- Any assumptions clearly separated from observed behavior.
