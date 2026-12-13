@@ -41,7 +41,7 @@
 
 ## Evidence status
 
-- The original reference screenshots were captured and retained by the student.
-- The student confirms that the implementation screenshots and demo video are complete. Keep those existing files in the local project evidence folder and preserve their filenames.
+- The screenshots stored in the project's `evidence/` directory are screenshots of the original reference diary application. They were used as reference material for observation, not as screenshots of this implementation.
+- The implementation screenshots and demo video were prepared separately from the `DiaryWorkshop` project folder; they are not stored in `evidence/`.
 - The final recorded Gradle build succeeded; see `evidence/build-result.txt`.
-- A successful build does not independently verify touch gestures, exact swipe percentages, keyboard insets, or visual fidelity. The final device recording is the evidence for those runtime checks; no individual 49%/50%/51% test result is asserted in this log.
+- A successful build does not independently verify touch gestures, exact swipe percentages, keyboard insets, or visual fidelity. The separate device demo is the evidence for runtime behavior; no individual 49%/50%/51% test result is asserted in this log.
